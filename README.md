@@ -14,7 +14,7 @@ x install libsodium
 
 ## Code insight
 
-Total: **83,280** lines of code across **499** files in the top 5 languages.
+Total: **83,281** lines of code across **499** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
@@ -22,7 +22,7 @@ Total: **83,280** lines of code across **499** files in the top 5 languages.
 | CHeader | 16,299 | 1,083 | 2,806 | 207 |
 | VisualStudioProject | 4,478 | 0 | 2 | 10 |
 | AssemblyGAS | 2,826 | 10 | 44 | 6 |
-| Zig | 2,072 | 7 | 205 | 17 |
+| Zig | 2,073 | 7 | 205 | 17 |
 
 ## OpenSSF Scorecard
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `1.0.22-RELEASE` (2026-04-09)
-- **Last commit**: 2026-12-08
+- **Last commit**: 2026-12-11
 - **Assets in release**: 11
 
 ## Popularity
 
-- **Stars**: 14,115 · **Forks**: 1,889 · **Open issues**: 859 · **Contributors**: 133
+- **Stars**: 14,118 · **Forks**: 1,890 · **Open issues**: 859 · **Contributors**: 133
 
 ## Totals (cumulative)
 
-- **Releases**: 35 · **Merged PRs**: 244 · **Open PRs**: 0 · **Closed issues**: 859 · **Open issues**: 0 · **Commits**: 4786
+- **Releases**: 35 · **Merged PRs**: 244 · **Open PRs**: 0 · **Closed issues**: 859 · **Open issues**: 0 · **Commits**: 4788
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 1 | 0 | 2 | 0 | 31 |
-| last60d | 2026-10-11 | 0 | 3 | 0 | 4 | 0 | 69 |
-| 90d | 2026-09-11 | 0 | 3 | 0 | 5 | 0 | 84 |
-| last180d | 2026-06-13 | 0 | 3 | 0 | 9 | 0 | 105 |
-| 360d | 2025-12-15 | 2 | 6 | 0 | 17 | 0 | 304 |
-| last720d | 2024-12-20 | 2 | 8 | 0 | 34 | 0 | 389 |
+| 30d | 2026-11-11 | 0 | 1 | 0 | 2 | 0 | 33 |
+| last60d | 2026-10-12 | 0 | 3 | 0 | 4 | 0 | 71 |
+| 90d | 2026-09-12 | 0 | 3 | 0 | 5 | 0 | 86 |
+| last180d | 2026-06-14 | 0 | 3 | 0 | 9 | 0 | 107 |
+| 360d | 2025-12-16 | 2 | 6 | 0 | 17 | 0 | 306 |
+| last720d | 2024-12-21 | 2 | 8 | 0 | 34 | 0 | 390 |
 
 ## Release assets
 
@@ -90,4 +90,4 @@ Install metadata for libsodium lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T13:15:12Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T13:53:00Z._
