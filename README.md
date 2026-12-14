@@ -14,7 +14,7 @@ x install libsodium
 
 ## Code insight
 
-Total: **83,300** lines of code across **499** files in the top 5 languages.
+Total: **83,315** lines of code across **499** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
@@ -22,7 +22,7 @@ Total: **83,300** lines of code across **499** files in the top 5 languages.
 | CHeader | 16,299 | 1,083 | 2,806 | 207 |
 | VisualStudioProject | 4,478 | 0 | 2 | 10 |
 | AssemblyGAS | 2,826 | 10 | 44 | 6 |
-| Zig | 2,089 | 7 | 206 | 17 |
+| Zig | 2,104 | 11 | 207 | 17 |
 
 ## OpenSSF Scorecard
 
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `1.0.22-RELEASE` (2026-04-09)
-- **Last commit**: 2026-12-12
+- **Last commit**: 2026-12-14
 - **Assets in release**: 11
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 35 · **Merged PRs**: 244 · **Open PRs**: 0 · **Closed issues**: 859 · **Open issues**: 0 · **Commits**: 4791
+- **Releases**: 35 · **Merged PRs**: 244 · **Open PRs**: 0 · **Closed issues**: 859 · **Open issues**: 0 · **Commits**: 4794
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 1 | 0 | 2 | 0 | 15 |
-| last60d | 2026-10-14 | 0 | 3 | 0 | 4 | 0 | 63 |
-| 90d | 2026-09-14 | 0 | 3 | 0 | 5 | 0 | 88 |
-| last180d | 2026-06-16 | 0 | 3 | 0 | 9 | 0 | 110 |
-| 360d | 2025-12-18 | 2 | 6 | 0 | 17 | 0 | 309 |
-| last720d | 2024-12-23 | 2 | 8 | 0 | 33 | 0 | 392 |
+| 30d | 2026-11-14 | 0 | 1 | 0 | 2 | 0 | 18 |
+| last60d | 2026-10-15 | 0 | 3 | 0 | 4 | 0 | 66 |
+| 90d | 2026-09-15 | 0 | 3 | 0 | 5 | 0 | 91 |
+| last180d | 2026-06-17 | 0 | 3 | 0 | 9 | 0 | 113 |
+| 360d | 2025-12-19 | 2 | 6 | 0 | 17 | 0 | 312 |
+| last720d | 2024-12-24 | 2 | 8 | 0 | 33 | 0 | 395 |
 
 ## Release assets
 
@@ -81,6 +81,25 @@ Lowest-scoring checks:
 | [libsodium-1.0.22.tar.gz.minisig](https://github.com/jedisct1/libsodium/releases/download/1.0.22-RELEASE/libsodium-1.0.22.tar.gz.minisig) | 318 B | `other` |
 | [libsodium-1.0.22.tar.gz.sig](https://github.com/jedisct1/libsodium/releases/download/1.0.22-RELEASE/libsodium-1.0.22.tar.gz.sig) | 594 B | `other` |
 
+## Distribution status
+
+Reported by **235** distros on [repology.org](https://repology.org/project/libsodium). **84** are ✅ on the latest upstream release, **125** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `1.0.22` | ✅ latest |
+| Debian 14 | `1.0.22` | ✅ latest |
+| Debian 13 | `1.0.18` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.0.18` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `1.0.18` | ⚠️ outdated |
+| Arch | `1.0.22` | ✅ latest |
+| Homebrew | `HEAD` | 🔄 rolling |
+| Fedora rawhide | `1.0.22` | ✅ latest |
+| Nix unstable | `1.0.22-unstable-2026-11-07` | ignored |
+| Void | `1.0.22` | ✅ latest |
+| Alpine edge | `1.0.22` | ✅ latest |
+| openSUSE Tumbleweed | `1.0.22` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for libsodium lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `libsodium` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -90,4 +109,4 @@ Install metadata for libsodium lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T11:54:11Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T12:41:48Z._
