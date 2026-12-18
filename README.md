@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `1.0.22-RELEASE` (2026-04-09)
-- **Last commit**: 2026-12-16
+- **Last commit**: 2026-12-17
 - **Assets in release**: 11
 
 ## Popularity
 
-- **Stars**: 14,123 · **Forks**: 1,889 · **Open issues**: 859 · **Contributors**: 133
+- **Stars**: 14,125 · **Forks**: 1,891 · **Open issues**: 859 · **Contributors**: 133
 
 ## Totals (cumulative)
 
-- **Releases**: 35 · **Merged PRs**: 244 · **Open PRs**: 0 · **Closed issues**: 859 · **Open issues**: 0 · **Commits**: 4808
+- **Releases**: 35 · **Merged PRs**: 244 · **Open PRs**: 0 · **Closed issues**: 859 · **Open issues**: 0 · **Commits**: 4809
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 0 | 0 | 1 | 0 | 32 |
-| last60d | 2026-10-18 | 0 | 3 | 0 | 4 | 0 | 80 |
-| 90d | 2026-09-18 | 0 | 3 | 0 | 5 | 0 | 105 |
-| last180d | 2026-06-20 | 0 | 3 | 0 | 9 | 0 | 127 |
-| 360d | 2025-12-22 | 2 | 6 | 0 | 17 | 0 | 326 |
-| last720d | 2024-12-27 | 2 | 8 | 0 | 33 | 0 | 409 |
+| 30d | 2026-11-18 | 0 | 0 | 0 | 1 | 0 | 33 |
+| last60d | 2026-10-19 | 0 | 3 | 0 | 4 | 0 | 81 |
+| 90d | 2026-09-19 | 0 | 3 | 0 | 5 | 0 | 106 |
+| last180d | 2026-06-21 | 0 | 3 | 0 | 9 | 0 | 128 |
+| 360d | 2025-12-23 | 2 | 6 | 0 | 17 | 0 | 327 |
+| last720d | 2024-12-28 | 2 | 8 | 0 | 33 | 0 | 410 |
 
 ## Release assets
 
@@ -90,4 +90,4 @@ Install metadata for libsodium lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T04:49:19Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T04:07:09Z._
