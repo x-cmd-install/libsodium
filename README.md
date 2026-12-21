@@ -14,11 +14,11 @@ x install libsodium
 
 ## Code insight
 
-Total: **83,350** lines of code across **499** files in the top 5 languages.
+Total: **83,372** lines of code across **499** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 50,389 | 1,358 | 6,428 | 259 |
+| C | 50,412 | 1,359 | 6,428 | 259 |
 | CHeader | 16,299 | 1,083 | 2,806 | 207 |
 | VisualStudioProject | 4,478 | 0 | 2 | 10 |
 | AssemblyGAS | 2,826 | 10 | 44 | 6 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `1.0.22-RELEASE` (2026-04-09)
-- **Last commit**: 2026-12-19
+- **Last commit**: 2026-12-20
 - **Assets in release**: 11
 
 ## Popularity
 
-- **Stars**: 14,127 · **Forks**: 1,890 · **Open issues**: 859 · **Contributors**: 133
+- **Stars**: 14,129 · **Forks**: 1,891 · **Open issues**: 859 · **Contributors**: 133
 
 ## Totals (cumulative)
 
-- **Releases**: 35 · **Merged PRs**: 244 · **Open PRs**: 0 · **Closed issues**: 859 · **Open issues**: 0 · **Commits**: 4812
+- **Releases**: 35 · **Merged PRs**: 244 · **Open PRs**: 0 · **Closed issues**: 859 · **Open issues**: 0 · **Commits**: 4821
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 0 | 0 | 1 | 0 | 32 |
-| last60d | 2026-10-21 | 0 | 3 | 0 | 4 | 0 | 79 |
-| 90d | 2026-09-21 | 0 | 3 | 0 | 5 | 0 | 108 |
-| last180d | 2026-06-23 | 0 | 3 | 0 | 9 | 0 | 130 |
-| 360d | 2025-12-25 | 2 | 6 | 0 | 17 | 0 | 286 |
-| last720d | 2024-12-30 | 2 | 8 | 0 | 33 | 0 | 413 |
+| 30d | 2026-11-21 | 0 | 0 | 0 | 1 | 0 | 41 |
+| last60d | 2026-10-22 | 0 | 2 | 0 | 4 | 0 | 88 |
+| 90d | 2026-09-22 | 0 | 3 | 0 | 4 | 0 | 117 |
+| last180d | 2026-06-24 | 0 | 3 | 0 | 9 | 0 | 139 |
+| 360d | 2025-12-26 | 2 | 6 | 0 | 17 | 0 | 295 |
+| last720d | 2024-12-31 | 2 | 8 | 0 | 33 | 0 | 422 |
 
 ## Release assets
 
@@ -83,7 +83,7 @@ Lowest-scoring checks:
 
 ## Distribution status
 
-Reported by **235** distros on [repology.org](https://repology.org/project/libsodium). **85** are ✅ on the latest upstream release, **124** are ⚠️ on an older version.
+Reported by **235** distros on [repology.org](https://repology.org/project/libsodium). **88** are ✅ on the latest upstream release, **121** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -93,7 +93,7 @@ Reported by **235** distros on [repology.org](https://repology.org/project/libso
 | Ubuntu 26.04 LTS | `1.0.18` | ⚠️ outdated |
 | Ubuntu 24.04 LTS | `1.0.18` | ⚠️ outdated |
 | Arch | `1.0.22` | ✅ latest |
-| Homebrew | `HEAD` | 🔄 rolling |
+| Homebrew | `1.0.22` | ✅ latest |
 | Fedora rawhide | `1.0.22` | ✅ latest |
 | Nix unstable | `1.0.22-unstable-2026-11-07` | ignored |
 | Void | `1.0.22` | ✅ latest |
@@ -109,4 +109,4 @@ Install metadata for libsodium lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T03:49:55Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T04:11:21Z._
