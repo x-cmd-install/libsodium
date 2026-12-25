@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1433206,
       "digest": "sha256:2a4a9b81c67d9a1a785a6f1120c893c2b641abb8fddd57f60d67600d9a73d097",
-      "download_count": 42,
+      "download_count": 55,
       "created_at": "2026-12-21T17:09:57Z",
       "updated_at": "2026-12-21T17:10:02Z",
       "browser_download_url": "https://github.com/jedisct1/libsodium/releases/download/1.0.23-RELEASE/libsodium-1.0.23-mingw.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 45514908,
       "digest": "sha256:99500269599821142ec2391ee5b455c3b2a376b22a8230a5ba7e0da5443e5669",
-      "download_count": 63,
+      "download_count": 107,
       "created_at": "2026-12-21T17:10:03Z",
       "updated_at": "2026-12-21T17:10:17Z",
       "browser_download_url": "https://github.com/jedisct1/libsodium/releases/download/1.0.23-RELEASE/libsodium-1.0.23-msvc.zip"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 320,
       "digest": "sha256:525fdf1b612c0e5738c97bd7de189058f5210079d0c516488b23401c47c00730",
-      "download_count": 13,
+      "download_count": 35,
       "created_at": "2026-12-21T17:10:16Z",
       "updated_at": "2026-12-21T17:10:17Z",
       "browser_download_url": "https://github.com/jedisct1/libsodium/releases/download/1.0.23-RELEASE/libsodium-1.0.23-msvc.zip.minisig"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 10620,
       "digest": "sha256:e29354b40e9fcad98436ca9c45c18cc87e1c32ca23617df937ef7ff05c06089b",
-      "download_count": 7,
+      "download_count": 9,
       "created_at": "2026-12-21T17:10:17Z",
       "updated_at": "2026-12-21T17:10:17Z",
       "browser_download_url": "https://github.com/jedisct1/libsodium/releases/download/1.0.23-RELEASE/libsodium-1.0.23-msvc.zip.minisig2"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 594,
       "digest": "sha256:097ffad8cd6dca0707feab26d5f41089695a43189310b8b5cfb9e192b5749144",
-      "download_count": 7,
+      "download_count": 9,
       "created_at": "2026-12-21T17:13:08Z",
       "updated_at": "2026-12-21T17:13:09Z",
       "browser_download_url": "https://github.com/jedisct1/libsodium/releases/download/1.0.23-RELEASE/libsodium-1.0.23-msvc.zip.sig"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 2148616,
       "digest": "sha256:7a43b97568d3a6b6dbfe1ccef8f13a7a0a04d8ec06499c0353014d5bfe47adf4",
-      "download_count": 946,
+      "download_count": 1692,
       "created_at": "2026-12-22T09:24:11Z",
       "updated_at": "2026-12-22T09:24:16Z",
       "browser_download_url": "https://github.com/jedisct1/libsodium/releases/download/1.0.23-RELEASE/libsodium-1.0.23.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 318,
       "digest": "sha256:8cfe8c07e77a92f1eba7e7e7167906a0acdb273a6c693cdbd13506e9cf852575",
-      "download_count": 34,
+      "download_count": 54,
       "created_at": "2026-12-22T09:24:11Z",
       "updated_at": "2026-12-22T09:24:11Z",
       "browser_download_url": "https://github.com/jedisct1/libsodium/releases/download/1.0.23-RELEASE/libsodium-1.0.23.tar.gz.minisig"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 594,
       "digest": "sha256:3274aded70547f6f48ae0e4ff5f885b21a3c974d75289214971343243edf3983",
-      "download_count": 13,
+      "download_count": 17,
       "created_at": "2026-12-22T09:24:11Z",
       "updated_at": "2026-12-22T09:24:11Z",
       "browser_download_url": "https://github.com/jedisct1/libsodium/releases/download/1.0.23-RELEASE/libsodium-1.0.23.tar.gz.sig"

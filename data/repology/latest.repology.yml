@@ -1,3 +1,14 @@
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: libsodium
+  binname: libsodium
+  visiblename: libsodium
+  version: 1.0.22
+  origversion: 1.0.22-1
+  status: outdated
+  summary: A modern, portable, easy to use crypto library
+  licenses:
+    - custom:ISC
 - repo: pld
   srcname: libsodium
   visiblename: libsodium
@@ -12,28 +23,44 @@
   status: outdated
   licenses:
     - ISC
-- repo: apertis_v2027
-  subrepo: v2027dev1/target
-  srcname: libsodium
-  binnames:
-    - libsodium23
-    - libsodium-dev
-  visiblename: libsodium
-  version: 1.0.18
-  origversion: 1.0.18-1+deb13u1+apertis0
+- repo: stalix
+  srcname: lib/sodium
+  binname: lib/sodium
+  visiblename: lib/sodium
+  version: 1.0.22
+  origversion: null
   status: outdated
   maintainers:
-    - gcs@debian.org
-- repo: spack
+    - anton@samokhvalov.xyz
+  categories:
+    - lib
+- repo: kiss_community
+  subrepo: community
   srcname: libsodium
   visiblename: libsodium
-  version: stable
+  version: 1.0.20
   origversion: null
-  status: rolling
+  status: outdated
   maintainers:
-    - alalazo@spack
-  licenses:
-    - ISC
+    - prathamin@proton.me
+- repo: slackware64_15_0
+  subrepo: patches
+  binname: libsodium
+  visiblename: libsodium
+  version: 1.0.18
+  origversion: null
+  status: outdated
+  maintainers:
+    - volkerdi@slackware.com
+- repo: slackware64_current
+  subrepo: slackware64
+  binname: libsodium
+  visiblename: libsodium
+  version: 1.0.23
+  origversion: null
+  status: newest
+  maintainers:
+    - volkerdi@slackware.com
 - repo: apertis_v2025
   subrepo: v2025/target
   srcname: libsodium
@@ -46,6 +73,100 @@
   status: outdated
   maintainers:
     - gcs@debian.org
+- repo: slackwarearm_15_0
+  subrepo: slackware
+  binname: libsodium
+  visiblename: libsodium
+  version: 1.0.18
+  origversion: null
+  status: outdated
+  maintainers:
+    - volkerdi@slackware.com
+- repo: amazon_2
+  srcname: libsodium
+  visiblename: libsodium
+  version: 1.0.18
+  origversion: 1.0.18-3.amzn2.0.1
+  status: outdated
+  summary: The Sodium crypto library
+  licenses:
+    - ISC
+  categories:
+    - Unspecified
+- repo: slackwarearm_15_0
+  subrepo: patches
+  binname: libsodium
+  visiblename: libsodium
+  version: 1.0.18
+  origversion: null
+  status: outdated
+  maintainers:
+    - volkerdi@slackware.com
+- repo: cygwin
+  srcname: libsodium
+  binname: libsodium-common
+  visiblename: libsodium-common
+  version: 1.0.20
+  origversion: 1.0.20-1
+  status: legacy
+  summary: Sodium crypto library
+  maintainers:
+    - libor.ukropec@cygwin
+  licenses:
+    - ISC
+  categories:
+    - Libs
+- repo: ibmi
+  srcname: libsodium
+  visiblename: libsodium
+  version: 1.0.18
+  origversion: 1.0.18-1
+  status: outdated
+  summary: A modern, portable, easy to use crypto library
+  licenses:
+    - ISC
+  categories:
+    - Unspecified
+- repo: apertis_v2023
+  subrepo: v2023/target
+  srcname: libsodium
+  binnames:
+    - libsodium23
+    - libsodium-dev
+  visiblename: libsodium
+  version: 1.0.18
+  origversion: 1.0.18-1+apertis1
+  status: outdated
+  maintainers:
+    - gcs@debian.org
+- repo: deepin_25
+  subrepo: main
+  srcname: libsodium
+  binnames:
+    - libsodium23
+    - libsodium-dev
+  visiblename: libsodium
+  version: 1.0.18
+  origversion: 1.0.18-1+deb13u1
+  status: outdated
+  maintainers:
+    - gcs@debian.org
+  categories:
+    - misc
+- repo: kali_rolling
+  subrepo: main
+  srcname: libsodium
+  binnames:
+    - libsodium26
+    - libsodium-dev
+  visiblename: libsodium
+  version: 1.0.22
+  origversion: 1.0.22-2
+  status: outdated
+  maintainers:
+    - gcs@debian.org
+  categories:
+    - misc
 - repo: adelie_current
   subrepo: user
   srcname: libsodium
@@ -118,135 +239,135 @@
     - developer@it-offshore.co.uk
   licenses:
     - ISC
-- repo: apertis_v2026
-  subrepo: v2026/target
+- repo: alpine_3_18
+  subrepo: main
+  srcname: libsodium
+  binname: libsodium-dev
+  visiblename: libsodium-dev
+  version: 1.0.18
+  origversion: 1.0.18-r3
+  status: outdated
+  summary: P(ortable|ackageable) NaCl-based crypto library (development files)
+  maintainers:
+    - developer@it-offshore.co.uk
+  licenses:
+    - ISC
+- repo: alpine_3_18
+  subrepo: main
+  srcname: libsodium
+  binname: libsodium-static
+  visiblename: libsodium-static
+  version: 1.0.18
+  origversion: 1.0.18-r3
+  status: outdated
+  summary: P(ortable|ackageable) NaCl-based crypto library (static library)
+  maintainers:
+    - developer@it-offshore.co.uk
+  licenses:
+    - ISC
+- repo: alpine_3_19
+  subrepo: main
+  srcname: libsodium
+  binname: libsodium
+  visiblename: libsodium
+  version: 1.0.19
+  origversion: 1.0.19-r0
+  status: outdated
+  summary: P(ortable|ackageable) NaCl-based crypto library
+  maintainers:
+    - developer@it-offshore.co.uk
+  licenses:
+    - ISC
+- repo: alpine_3_19
+  subrepo: main
+  srcname: libsodium
+  binname: libsodium-dev
+  visiblename: libsodium-dev
+  version: 1.0.19
+  origversion: 1.0.19-r0
+  status: outdated
+  summary: P(ortable|ackageable) NaCl-based crypto library (development files)
+  maintainers:
+    - developer@it-offshore.co.uk
+  licenses:
+    - ISC
+- repo: alpine_3_19
+  subrepo: main
+  srcname: libsodium
+  binname: libsodium-static
+  visiblename: libsodium-static
+  version: 1.0.19
+  origversion: 1.0.19-r0
+  status: outdated
+  summary: P(ortable|ackageable) NaCl-based crypto library (static library)
+  maintainers:
+    - developer@it-offshore.co.uk
+  licenses:
+    - ISC
+- repo: alpine_3_20
+  subrepo: main
+  srcname: libsodium
+  binname: libsodium
+  visiblename: libsodium
+  version: 1.0.19
+  origversion: 1.0.19-r1
+  status: outdated
+  summary: P(ortable|ackageable) NaCl-based crypto library
+  maintainers:
+    - developer@it-offshore.co.uk
+  licenses:
+    - ISC
+- repo: alpine_3_20
+  subrepo: main
+  srcname: libsodium
+  binname: libsodium-dev
+  visiblename: libsodium-dev
+  version: 1.0.19
+  origversion: 1.0.19-r1
+  status: outdated
+  summary: P(ortable|ackageable) NaCl-based crypto library (development files)
+  maintainers:
+    - developer@it-offshore.co.uk
+  licenses:
+    - ISC
+- repo: alpine_3_20
+  subrepo: main
+  srcname: libsodium
+  binname: libsodium-static
+  visiblename: libsodium-static
+  version: 1.0.19
+  origversion: 1.0.19-r1
+  status: outdated
+  summary: P(ortable|ackageable) NaCl-based crypto library (static library)
+  maintainers:
+    - developer@it-offshore.co.uk
+  licenses:
+    - ISC
+- repo: alpine_3_21
+  subrepo: main
+  srcname: libsodium
+  binname: libsodium
+  visiblename: libsodium
+  version: 1.0.20
+  origversion: 1.0.20-r1
+  status: outdated
+  summary: P(ortable|ackageable) NaCl-based crypto library
+  maintainers:
+    - developer@it-offshore.co.uk
+  licenses:
+    - ISC
+- repo: apertis_v2024
+  subrepo: v2024/target
   srcname: libsodium
   binnames:
     - libsodium23
     - libsodium-dev
   visiblename: libsodium
   version: 1.0.18
-  origversion: 1.0.18-1+deb13u1+apertis0
+  origversion: 1.0.18-1+deb12u1+apertis0
   status: outdated
   maintainers:
     - gcs@debian.org
-- repo: alpine_3_18
-  subrepo: main
-  srcname: libsodium
-  binname: libsodium-dev
-  visiblename: libsodium-dev
-  version: 1.0.18
-  origversion: 1.0.18-r3
-  status: outdated
-  summary: P(ortable|ackageable) NaCl-based crypto library (development files)
-  maintainers:
-    - developer@it-offshore.co.uk
-  licenses:
-    - ISC
-- repo: alpine_3_18
-  subrepo: main
-  srcname: libsodium
-  binname: libsodium-static
-  visiblename: libsodium-static
-  version: 1.0.18
-  origversion: 1.0.18-r3
-  status: outdated
-  summary: P(ortable|ackageable) NaCl-based crypto library (static library)
-  maintainers:
-    - developer@it-offshore.co.uk
-  licenses:
-    - ISC
-- repo: alpine_3_19
-  subrepo: main
-  srcname: libsodium
-  binname: libsodium
-  visiblename: libsodium
-  version: 1.0.19
-  origversion: 1.0.19-r0
-  status: outdated
-  summary: P(ortable|ackageable) NaCl-based crypto library
-  maintainers:
-    - developer@it-offshore.co.uk
-  licenses:
-    - ISC
-- repo: alpine_3_19
-  subrepo: main
-  srcname: libsodium
-  binname: libsodium-dev
-  visiblename: libsodium-dev
-  version: 1.0.19
-  origversion: 1.0.19-r0
-  status: outdated
-  summary: P(ortable|ackageable) NaCl-based crypto library (development files)
-  maintainers:
-    - developer@it-offshore.co.uk
-  licenses:
-    - ISC
-- repo: alpine_3_19
-  subrepo: main
-  srcname: libsodium
-  binname: libsodium-static
-  visiblename: libsodium-static
-  version: 1.0.19
-  origversion: 1.0.19-r0
-  status: outdated
-  summary: P(ortable|ackageable) NaCl-based crypto library (static library)
-  maintainers:
-    - developer@it-offshore.co.uk
-  licenses:
-    - ISC
-- repo: alpine_3_20
-  subrepo: main
-  srcname: libsodium
-  binname: libsodium
-  visiblename: libsodium
-  version: 1.0.19
-  origversion: 1.0.19-r1
-  status: outdated
-  summary: P(ortable|ackageable) NaCl-based crypto library
-  maintainers:
-    - developer@it-offshore.co.uk
-  licenses:
-    - ISC
-- repo: alpine_3_20
-  subrepo: main
-  srcname: libsodium
-  binname: libsodium-dev
-  visiblename: libsodium-dev
-  version: 1.0.19
-  origversion: 1.0.19-r1
-  status: outdated
-  summary: P(ortable|ackageable) NaCl-based crypto library (development files)
-  maintainers:
-    - developer@it-offshore.co.uk
-  licenses:
-    - ISC
-- repo: alpine_3_20
-  subrepo: main
-  srcname: libsodium
-  binname: libsodium-static
-  visiblename: libsodium-static
-  version: 1.0.19
-  origversion: 1.0.19-r1
-  status: outdated
-  summary: P(ortable|ackageable) NaCl-based crypto library (static library)
-  maintainers:
-    - developer@it-offshore.co.uk
-  licenses:
-    - ISC
-- repo: alpine_3_21
-  subrepo: main
-  srcname: libsodium
-  binname: libsodium
-  visiblename: libsodium
-  version: 1.0.20
-  origversion: 1.0.20-r1
-  status: outdated
-  summary: P(ortable|ackageable) NaCl-based crypto library
-  maintainers:
-    - developer@it-offshore.co.uk
-  licenses:
-    - ISC
 - repo: alpine_3_21
   subrepo: main
   srcname: libsodium
@@ -434,9 +555,9 @@
   srcname: libsodium
   binname: libsodium
   visiblename: libsodium
-  version: 1.0.22
-  origversion: 1.0.22-r0
-  status: outdated
+  version: 1.0.23
+  origversion: 1.0.23-r0
+  status: newest
   summary: P(ortable|ackageable) NaCl-based crypto library
   maintainers:
     - dne+alpine@mayonnaise.net
@@ -447,9 +568,9 @@
   srcname: libsodium
   binname: libsodium-dev
   visiblename: libsodium-dev
-  version: 1.0.22
-  origversion: 1.0.22-r0
-  status: outdated
+  version: 1.0.23
+  origversion: 1.0.23-r0
+  status: newest
   summary: P(ortable|ackageable) NaCl-based crypto library (development files)
   maintainers:
     - dne+alpine@mayonnaise.net
@@ -460,9 +581,9 @@
   srcname: libsodium
   binname: libsodium-static
   visiblename: libsodium-static
-  version: 1.0.22
-  origversion: 1.0.22-r0
-  status: outdated
+  version: 1.0.23
+  origversion: 1.0.23-r0
+  status: newest
   summary: P(ortable|ackageable) NaCl-based crypto library (static library)
   maintainers:
     - dne+alpine@mayonnaise.net
@@ -515,17 +636,6 @@
     - ISC
   categories:
     - Unspecified
-- repo: amazon_2
-  srcname: libsodium
-  visiblename: libsodium
-  version: 1.0.18
-  origversion: 1.0.18-3.amzn2.0.1
-  status: outdated
-  summary: The Sodium crypto library
-  licenses:
-    - ISC
-  categories:
-    - Unspecified
 - repo: aosc
   srcname: runtime-cryptography/libsodium
   binname: libsodium
@@ -538,27 +648,27 @@
     - fallback-mnt-aosc@repology
   categories:
     - libs
-- repo: apertis_v2023
-  subrepo: v2023/target
+- repo: apertis_v2026
+  subrepo: v2026/target
   srcname: libsodium
   binnames:
     - libsodium23
     - libsodium-dev
   visiblename: libsodium
   version: 1.0.18
-  origversion: 1.0.18-1+apertis1
+  origversion: 1.0.18-1+deb13u1+apertis0
   status: outdated
   maintainers:
     - gcs@debian.org
-- repo: apertis_v2024
-  subrepo: v2024/target
+- repo: apertis_v2027
+  subrepo: v2027dev1/target
   srcname: libsodium
   binnames:
     - libsodium23
     - libsodium-dev
   visiblename: libsodium
   version: 1.0.18
-  origversion: 1.0.18-1+deb12u1+apertis0
+  origversion: 1.0.18-1+deb13u1+apertis0
   status: outdated
   maintainers:
     - gcs@debian.org
@@ -585,55 +695,6 @@
     - fallback-mnt-aur@repology
   licenses:
     - MIT
-- repo: aur
-  srcname: libsodium-git
-  binname: libsodium-git
-  visiblename: libsodium-git
-  version: 1.0.18.r575.g66a68f09
-  origversion: 1.0.18.r575.g66a68f09-1
-  status: rolling
-  summary: A modern, portable, easy to use crypto library
-  maintainers:
-    - chocobo1@aur
-  licenses:
-    - custom:ISC
-- repo: aur
-  srcname: libsodium-static
-  binname: libsodium-static
-  visiblename: libsodium-static
-  version: 1.0.22
-  origversion: 1.0.22-1
-  status: outdated
-  summary: P(ortable|ackageable) NaCl-based crypto library (static library)
-  maintainers:
-    - pizzaman@aur
-  licenses:
-    - custom:ISC
-- repo: aur
-  srcname: lib32-libsodium
-  binname: lib32-libsodium
-  visiblename: lib32-libsodium
-  version: 1.0.22
-  origversion: 1.0.22-1
-  status: outdated
-  summary: A modern, portable, easy to use crypto library
-  maintainers:
-    - fallback-mnt-aur@repology
-  licenses:
-    - custom:ISC
-- repo: aur
-  srcname: mingw-w64-libsodium
-  binname: mingw-w64-libsodium
-  visiblename: mingw-w64-libsodium
-  version: 1.0.20
-  origversion: 1.0.20-2
-  status: outdated
-  summary: A modern, portable, easy to use crypto library (mingw-w64)
-  maintainers:
-    - radioflash@aur
-    - martchus@aur
-  licenses:
-    - custom:ISC
 - repo: aur
   srcname: android-aarch64-libsodium
   binname: android-aarch64-libsodium
@@ -694,6 +755,55 @@
     - fallback-mnt-aur@repology
   licenses:
     - custom:ISC
+- repo: aur
+  srcname: mingw-w64-libsodium
+  binname: mingw-w64-libsodium
+  visiblename: mingw-w64-libsodium
+  version: 1.0.20
+  origversion: 1.0.20-2
+  status: outdated
+  summary: A modern, portable, easy to use crypto library (mingw-w64)
+  maintainers:
+    - radioflash@aur
+    - martchus@aur
+  licenses:
+    - custom:ISC
+- repo: aur
+  srcname: lib32-libsodium
+  binname: lib32-libsodium
+  visiblename: lib32-libsodium
+  version: 1.0.22
+  origversion: 1.0.22-1
+  status: outdated
+  summary: A modern, portable, easy to use crypto library
+  maintainers:
+    - fallback-mnt-aur@repology
+  licenses:
+    - custom:ISC
+- repo: aur
+  srcname: libsodium-static
+  binname: libsodium-static
+  visiblename: libsodium-static
+  version: 1.0.22
+  origversion: 1.0.22-1
+  status: outdated
+  summary: P(ortable|ackageable) NaCl-based crypto library (static library)
+  maintainers:
+    - pizzaman@aur
+  licenses:
+    - custom:ISC
+- repo: aur
+  srcname: libsodium-git
+  binname: libsodium-git
+  visiblename: libsodium-git
+  version: 1.0.18.r575.g66a68f09
+  origversion: 1.0.18.r575.g66a68f09-1
+  status: rolling
+  summary: A modern, portable, easy to use crypto library
+  maintainers:
+    - chocobo1@aur
+  licenses:
+    - custom:ISC
 - repo: artix
   subrepo: world
   srcname: libsodium
@@ -705,28 +815,14 @@
   summary: A modern, portable, easy to use crypto library
   licenses:
     - custom:ISC
-- repo: cygwin
-  srcname: libsodium
-  binname: libsodium-debuginfo
-  visiblename: libsodium-debuginfo
-  version: 1.0.22
-  origversion: 1.0.22-1
-  status: outdated
-  summary: Sodium crypto library
-  maintainers:
-    - libor.ukropec@cygwin
-  licenses:
-    - ISC
-  categories:
-    - Debug
 - repo: chimera
   subrepo: main
   srcname: libsodium
   binname: libsodium
   visiblename: libsodium
-  version: 1.0.22
-  origversion: 1.0.22-r0
-  status: outdated
+  version: 1.0.23
+  origversion: 1.0.23-r0
+  status: newest
   summary: Modern and easy-to-use crypto library
   licenses:
     - ISC
@@ -735,9 +831,9 @@
   srcname: libsodium
   binname: libsodium-devel
   visiblename: libsodium-devel
-  version: 1.0.22
-  origversion: 1.0.22-r0
-  status: outdated
+  version: 1.0.23
+  origversion: 1.0.23-r0
+  status: newest
   summary: Modern and easy-to-use crypto library (development files)
   licenses:
     - ISC
@@ -746,9 +842,9 @@
   srcname: libsodium
   binname: libsodium-devel-static
   visiblename: libsodium-devel-static
-  version: 1.0.22
-  origversion: 1.0.22-r0
-  status: outdated
+  version: 1.0.23
+  origversion: 1.0.23-r0
+  status: newest
   summary: Modern and easy-to-use crypto library (development files) (static libraries)
   licenses:
     - ISC
@@ -757,9 +853,9 @@
   srcname: libsodium
   binname: libsodium-doc
   visiblename: libsodium-doc
-  version: 1.0.22
-  origversion: 1.0.22-r0
-  status: outdated
+  version: 1.0.23
+  origversion: 1.0.23-r0
+  status: newest
   summary: Modern and easy-to-use crypto library (documentation)
   licenses:
     - ISC
@@ -798,20 +894,6 @@
   summary: A modern, portable, easy to use crypto library
   maintainers:
     - tbier@posteo.de
-- repo: cygwin
-  srcname: libsodium
-  binname: libsodium-common
-  visiblename: libsodium-common
-  version: 1.0.20
-  origversion: 1.0.20-1
-  status: legacy
-  summary: Sodium crypto library
-  maintainers:
-    - libor.ukropec@cygwin
-  licenses:
-    - ISC
-  categories:
-    - Libs
 - repo: cygwin
   srcname: libsodium
   binname: libsodium-debuginfo
@@ -896,6 +978,20 @@
     - ISC
   categories:
     - Libs
+- repo: cygwin
+  srcname: libsodium
+  binname: libsodium-debuginfo
+  visiblename: libsodium-debuginfo
+  version: 1.0.22
+  origversion: 1.0.22-1
+  status: outdated
+  summary: Sodium crypto library
+  maintainers:
+    - libor.ukropec@cygwin
+  licenses:
+    - ISC
+  categories:
+    - Debug
 - repo: cygwin
   srcname: libsodium
   binname: libsodium-devel
@@ -977,20 +1073,6 @@
   categories:
     - Devel
 - repo: debian_11
-  subrepo: bullseye-security/main
-  srcname: libsodium
-  binnames:
-    - libsodium23
-    - libsodium-dev
-  visiblename: libsodium
-  version: 1.0.18
-  origversion: 1.0.18-1+deb11u1
-  status: outdated
-  maintainers:
-    - gcs@debian.org
-  categories:
-    - misc
-- repo: debian_11
   subrepo: bullseye/main
   srcname: libsodium
   binnames:
@@ -999,6 +1081,20 @@
   visiblename: libsodium
   version: 1.0.18
   origversion: 1.0.18-1
+  status: outdated
+  maintainers:
+    - gcs@debian.org
+  categories:
+    - misc
+- repo: debian_11
+  subrepo: bullseye-security/main
+  srcname: libsodium
+  binnames:
+    - libsodium23
+    - libsodium-dev
+  visiblename: libsodium
+  version: 1.0.18
+  origversion: 1.0.18-1+deb11u1
   status: outdated
   maintainers:
     - gcs@debian.org
@@ -1033,7 +1129,7 @@
   categories:
     - misc
 - repo: debian_13
-  subrepo: trixie/main
+  subrepo: trixie-security/main
   srcname: libsodium
   binnames:
     - libsodium23
@@ -1046,8 +1142,21 @@
     - gcs@debian.org
   categories:
     - misc
+- repo: kaos_build
+  subrepo: build
+  srcname: libsodium
+  binname: libsodium
+  visiblename: libsodium
+  version: 1.0.23
+  origversion: 1.0.23-1
+  status: newest
+  summary: Sodium is a portable, cross-compilable, installable, fork of NaCl with a compatible API.
+  maintainers:
+    - demm@kaosx.us
+  licenses:
+    - custom:ISC
 - repo: debian_13
-  subrepo: trixie-security/main
+  subrepo: trixie/main
   srcname: libsodium
   binnames:
     - libsodium23
@@ -1074,15 +1183,6 @@
     - gcs@debian.org
   categories:
     - misc
-- repo: slackwarearm_15_0
-  subrepo: patches
-  binname: libsodium
-  visiblename: libsodium
-  version: 1.0.18
-  origversion: null
-  status: outdated
-  maintainers:
-    - volkerdi@slackware.com
 - repo: debian_unstable
   subrepo: sid/main
   srcname: libsodium
@@ -1092,7 +1192,21 @@
   visiblename: libsodium
   version: 1.0.22
   origversion: 1.0.22-2
-  status: outdated
+  status: legacy
+  maintainers:
+    - gcs@debian.org
+  categories:
+    - misc
+- repo: debian_unstable
+  subrepo: sid/main
+  srcname: libsodium
+  binnames:
+    - libsodium26
+    - libsodium-dev
+  visiblename: libsodium
+  version: 1.0.23
+  origversion: 1.0.23-1
+  status: newest
   maintainers:
     - gcs@debian.org
   categories:
@@ -1111,20 +1225,6 @@
     - gcs@debian.org
   categories:
     - libs
-- repo: deepin_25
-  subrepo: main
-  srcname: libsodium
-  binnames:
-    - libsodium23
-    - libsodium-dev
-  visiblename: libsodium
-  version: 1.0.18
-  origversion: 1.0.18-1+deb13u1
-  status: outdated
-  maintainers:
-    - gcs@debian.org
-  categories:
-    - misc
 - repo: devuan_4_0
   subrepo: chimaera/main
   srcname: libsodium
@@ -1227,31 +1327,11 @@
   version: 1.0.23
   origversion: null
   status: newest
-  summary: Packageable port of NaCl, a fast & secure crypto lib
+  summary: A modern and easy-to-use crypto library
   maintainers:
     - fallback-mnt-exherbo@repology
   categories:
     - dev-libs
-- repo: fedora_40
-  subrepo: updates
-  srcname: libsodium
-  binnames:
-    - libsodium
-    - libsodium-devel
-    - libsodium-static
-    - mingw32-libsodium
-    - mingw64-libsodium
-    - libsodium-debuginfo
-    - libsodium-debugsource
-  visiblename: libsodium
-  version: 1.0.20
-  origversion: 1.0.20-1.fc40
-  status: outdated
-  summary: The Sodium crypto library
-  licenses:
-    - ISC
-  categories:
-    - Unspecified
 - repo: fedora_40
   subrepo: release
   srcname: libsodium
@@ -1272,18 +1352,8 @@
     - ISC
   categories:
     - Unspecified
-- repo: starkos
-  subrepo: extra
-  srcname: libsodium
-  visiblename: libsodium
-  version: 1.0.23
-  origversion: 1.0.23-1
-  status: newest
-  summary: Portable ackageable NaCl-based crypto library
-  maintainers:
-    - starkos@disroot.org
-- repo: fedora_41
-  subrepo: release
+- repo: fedora_40
+  subrepo: updates
   srcname: libsodium
   binnames:
     - libsodium
@@ -1291,9 +1361,11 @@
     - libsodium-static
     - mingw32-libsodium
     - mingw64-libsodium
+    - libsodium-debuginfo
+    - libsodium-debugsource
   visiblename: libsodium
   version: 1.0.20
-  origversion: 1.0.20-2.fc41
+  origversion: 1.0.20-1.fc40
   status: outdated
   summary: The Sodium crypto library
   licenses:
@@ -1312,6 +1384,24 @@
   visiblename: libsodium
   version: 1.0.20
   origversion: 1.0.20-3.fc41
+  status: outdated
+  summary: The Sodium crypto library
+  licenses:
+    - ISC
+  categories:
+    - Unspecified
+- repo: fedora_41
+  subrepo: release
+  srcname: libsodium
+  binnames:
+    - libsodium
+    - libsodium-devel
+    - libsodium-static
+    - mingw32-libsodium
+    - mingw64-libsodium
+  visiblename: libsodium
+  version: 1.0.20
+  origversion: 1.0.20-2.fc41
   status: outdated
   summary: The Sodium crypto library
   licenses:
@@ -1395,6 +1485,24 @@
   categories:
     - Unspecified
 - repo: fedora_44
+  subrepo: release
+  srcname: libsodium
+  binnames:
+    - libsodium
+    - libsodium-devel
+    - libsodium-static
+    - mingw32-libsodium
+    - mingw64-libsodium
+  visiblename: libsodium
+  version: 1.0.21
+  origversion: 1.0.21-3.fc44
+  status: legacy
+  summary: The Sodium crypto library
+  licenses:
+    - ISC AND BSD-2-Clause AND CC0-1.0
+  categories:
+    - Unspecified
+- repo: fedora_44
   subrepo: updates
   srcname: libsodium
   binnames:
@@ -1414,24 +1522,19 @@
     - ISC AND BSD-2-Clause AND CC0-1.0
   categories:
     - Unspecified
-- repo: fedora_44
-  subrepo: release
+- repo: kaos
+  subrepo: main
   srcname: libsodium
-  binnames:
-    - libsodium
-    - libsodium-devel
-    - libsodium-static
-    - mingw32-libsodium
-    - mingw64-libsodium
+  binname: libsodium
   visiblename: libsodium
-  version: 1.0.21
-  origversion: 1.0.21-3.fc44
-  status: legacy
-  summary: The Sodium crypto library
+  version: 1.0.22
+  origversion: 1.0.22-1
+  status: outdated
+  summary: Sodium is a portable, cross-compilable, installable, fork of NaCl with a compatible API.
+  maintainers:
+    - demm@kaosx.us
   licenses:
-    - ISC AND BSD-2-Clause AND CC0-1.0
-  categories:
-    - Unspecified
+    - custom:ISC
 - repo: fedora_45
   subrepo: release
   srcname: libsodium
@@ -1562,53 +1665,6 @@
   origversion: null
   status: rolling
   summary: NaCl networking and cryptography library
-- repo: ibmi
-  srcname: libsodium
-  visiblename: libsodium
-  version: 1.0.18
-  origversion: 1.0.18-1
-  status: outdated
-  summary: A modern, portable, easy to use crypto library
-  licenses:
-    - ISC
-  categories:
-    - Unspecified
-- repo: kali_rolling
-  subrepo: main
-  srcname: libsodium
-  binnames:
-    - libsodium26
-    - libsodium-dev
-  visiblename: libsodium
-  version: 1.0.22
-  origversion: 1.0.22-2
-  status: outdated
-  maintainers:
-    - gcs@debian.org
-  categories:
-    - misc
-- repo: kaos
-  subrepo: main
-  srcname: libsodium
-  binname: libsodium
-  visiblename: libsodium
-  version: 1.0.22
-  origversion: 1.0.22-1
-  status: outdated
-  summary: Sodium is a portable, cross-compilable, installable, fork of NaCl with a compatible API.
-  maintainers:
-    - demm@kaosx.us
-  licenses:
-    - custom:ISC
-- repo: kiss_community
-  subrepo: community
-  srcname: libsodium
-  visiblename: libsodium
-  version: 1.0.20
-  origversion: null
-  status: outdated
-  maintainers:
-    - prathamin@proton.me
 - repo: liguros_stable
   srcname: dev-libs/libsodium
   visiblename: dev-libs/libsodium
@@ -1638,6 +1694,19 @@
 - repo: liguros_develop
   srcname: dev-libs/libsodium
   visiblename: dev-libs/libsodium
+  version: 1.0.23
+  origversion: null
+  status: newest
+  summary: Portable fork of NaCl, a higher-level cryptographic library
+  maintainers:
+    - sam@gentoo.org
+  licenses:
+    - ISC
+  categories:
+    - dev-libs
+- repo: liguros_develop
+  srcname: dev-libs/libsodium
+  visiblename: dev-libs/libsodium
   version: 1.0.21_p20260122
   origversion: null
   status: legacy
@@ -1653,7 +1722,7 @@
   visiblename: dev-libs/libsodium
   version: 1.0.22
   origversion: null
-  status: outdated
+  status: legacy
   summary: Portable fork of NaCl, a higher-level cryptographic library
   maintainers:
     - sam@gentoo.org
@@ -1717,17 +1786,6 @@
   licenses:
     - custom:ISC
 - repo: manjaro_testing
-  subrepo: extra
-  srcname: libsodium
-  binname: libsodium
-  visiblename: libsodium
-  version: 1.0.22
-  origversion: 1.0.22-1
-  status: outdated
-  summary: A modern, portable, easy to use crypto library
-  licenses:
-    - custom:ISC
-- repo: manjaro_unstable
   subrepo: extra
   srcname: libsodium
   binname: libsodium
@@ -1859,9 +1917,9 @@
   srcname: security/libsodium
   binname: libsodium
   visiblename: security/libsodium
-  version: 1.0.22
+  version: 1.0.23
   origversion: null
-  status: outdated
+  status: newest
   summary: library for network communications and cryptography
   maintainers:
     - stu.ports@spacehopper.org
@@ -2046,9 +2104,9 @@
     - libsodium-devel
     - libsodium-static
   visiblename: libsodium
-  version: 1.0.22
-  origversion: 1.0.22-3mamba
-  status: outdated
+  version: 1.0.23
+  origversion: 1.0.23-1mamba
+  status: newest
   summary: A modern and easy-to-use crypto library
   maintainers:
     - silvan@openmamba.org
@@ -2255,20 +2313,6 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot-updates/main
-  srcname: libsodium
-  binnames:
-    - libsodium23
-    - libsodium-dev
-  visiblename: libsodium
-  version: 1.0.18
-  origversion: 1.0.18-1+deb13u1
-  status: outdated
-  maintainers:
-    - gcs@debian.org
-  categories:
-    - libs
-- repo: parrot
   subrepo: parrot/main
   srcname: libsodium
   binnames:
@@ -2282,6 +2326,20 @@
     - gcs@debian.org
   categories:
     - misc
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: libsodium
+  binnames:
+    - libsodium23
+    - libsodium-dev
+  visiblename: libsodium
+  version: 1.0.18
+  origversion: 1.0.18-1+deb13u1
+  status: outdated
+  maintainers:
+    - gcs@debian.org
+  categories:
+    - libs
 - repo: pclinuxos
   srcname: sodium
   visiblename: sodium
@@ -2526,33 +2584,6 @@
   status: outdated
   maintainers:
     - volkerdi@slackware.com
-- repo: slackware64_15_0
-  subrepo: patches
-  binname: libsodium
-  visiblename: libsodium
-  version: 1.0.18
-  origversion: null
-  status: outdated
-  maintainers:
-    - volkerdi@slackware.com
-- repo: slackware64_current
-  subrepo: slackware64
-  binname: libsodium
-  visiblename: libsodium
-  version: 1.0.23
-  origversion: null
-  status: newest
-  maintainers:
-    - volkerdi@slackware.com
-- repo: slackwarearm_15_0
-  subrepo: slackware
-  binname: libsodium
-  visiblename: libsodium
-  version: 1.0.18
-  origversion: null
-  status: outdated
-  maintainers:
-    - volkerdi@slackware.com
 - repo: slitaz_i486
   srcname: libsodium
   binname: libsodium
@@ -2664,6 +2695,16 @@
 - repo: spack
   srcname: libsodium
   visiblename: libsodium
+  version: stable
+  origversion: null
+  status: rolling
+  maintainers:
+    - alalazo@spack
+  licenses:
+    - ISC
+- repo: spack
+  srcname: libsodium
+  visiblename: libsodium
   version: 1.0.22
   origversion: null
   status: outdated
@@ -2671,28 +2712,27 @@
     - alalazo@spack
   licenses:
     - ISC
-- repo: stalix
-  srcname: lib/sodium
-  binname: lib/sodium
-  visiblename: lib/sodium
-  version: 1.0.22
-  origversion: null
-  status: outdated
-  maintainers:
-    - anton@samokhvalov.xyz
-  categories:
-    - lib
 - repo: stalix_dev
   srcname: lib/sodium
   binname: lib/sodium
   visiblename: lib/sodium
-  version: 1.0.22
+  version: 1.0.23
   origversion: null
-  status: outdated
+  status: newest
   maintainers:
     - anton@samokhvalov.xyz
   categories:
     - lib
+- repo: starkos
+  subrepo: extra
+  srcname: libsodium
+  visiblename: libsodium
+  version: 1.0.23
+  origversion: 1.0.23-2
+  status: newest
+  summary: Portable ackageable NaCl-based crypto library
+  maintainers:
+    - starkos@disroot.org
 - repo: t2
   srcname: libsodium
   visiblename: libsodium
@@ -2793,20 +2833,6 @@
   categories:
     - misc
 - repo: ubuntu_22_04
-  subrepo: jammy/main
-  srcname: libsodium
-  binnames:
-    - libsodium23
-    - libsodium-dev
-  visiblename: libsodium
-  version: 1.0.18
-  origversion: 1.0.18-1build2
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-  categories:
-    - misc
-- repo: ubuntu_22_04
   subrepo: jammy-updates/main
   srcname: libsodium
   binnames:
@@ -2815,6 +2841,20 @@
   visiblename: libsodium
   version: 1.0.18
   origversion: 1.0.18-1ubuntu0.22.04.1
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+  categories:
+    - misc
+- repo: ubuntu_22_04
+  subrepo: jammy/main
+  srcname: libsodium
+  binnames:
+    - libsodium23
+    - libsodium-dev
+  visiblename: libsodium
+  version: 1.0.18
+  origversion: 1.0.18-1build2
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
@@ -2849,20 +2889,6 @@
   categories:
     - misc
 - repo: ubuntu_25_04
-  subrepo: plucky-updates/main
-  srcname: libsodium
-  binnames:
-    - libsodium23
-    - libsodium-dev
-  visiblename: libsodium
-  version: 1.0.18
-  origversion: 1.0.18-1ubuntu0.25.04.1
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-  categories:
-    - misc
-- repo: ubuntu_25_04
   subrepo: plucky/main
   srcname: libsodium
   binnames:
@@ -2876,15 +2902,15 @@
     - ubuntu-devel-discuss@lists.ubuntu.com
   categories:
     - misc
-- repo: ubuntu_25_10
-  subrepo: questing/main
+- repo: ubuntu_25_04
+  subrepo: plucky-updates/main
   srcname: libsodium
   binnames:
     - libsodium23
     - libsodium-dev
   visiblename: libsodium
   version: 1.0.18
-  origversion: 1.0.18-1build3
+  origversion: 1.0.18-1ubuntu0.25.04.1
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
@@ -2899,6 +2925,20 @@
   visiblename: libsodium
   version: 1.0.18
   origversion: 1.0.18-1ubuntu0.25.10.1
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+  categories:
+    - misc
+- repo: ubuntu_25_10
+  subrepo: questing/main
+  srcname: libsodium
+  binnames:
+    - libsodium23
+    - libsodium-dev
+  visiblename: libsodium
+  version: 1.0.18
+  origversion: 1.0.18-1build3
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
@@ -2946,12 +2986,133 @@
     - gcs@debian.org
   categories:
     - misc
+- repo: vaur
+  srcname: android-aarch64-libsodium
+  binname: android-aarch64-libsodium
+  visiblename: android-aarch64-libsodium
+  version: 1.0.20
+  origversion: 1.0.20-2
+  status: outdated
+  summary: P(ortable|ackageable) NaCl-based crypto library (Android aarch64)
+  maintainers:
+    - fallback-mnt-vaur@repology
+  licenses:
+    - custom:ISC
+- repo: vaur
+  srcname: android-armv7a-eabi-libsodium
+  binname: android-armv7a-eabi-libsodium
+  visiblename: android-armv7a-eabi-libsodium
+  version: 1.0.20
+  origversion: 1.0.20-2
+  status: outdated
+  summary: P(ortable|ackageable) NaCl-based crypto library (Android armv7a-eabi)
+  maintainers:
+    - fallback-mnt-vaur@repology
+  licenses:
+    - custom:ISC
+- repo: vaur
+  srcname: android-riscv64-libsodium
+  binname: android-riscv64-libsodium
+  visiblename: android-riscv64-libsodium
+  version: 1.0.20
+  origversion: 1.0.20-2
+  status: outdated
+  summary: P(ortable|ackageable) NaCl-based crypto library (Android riscv64)
+  maintainers:
+    - fallback-mnt-vaur@repology
+  licenses:
+    - custom:ISC
+- repo: vaur
+  srcname: android-x86-64-libsodium
+  binname: android-x86-64-libsodium
+  visiblename: android-x86-64-libsodium
+  version: 1.0.20
+  origversion: 1.0.20-2
+  status: outdated
+  summary: P(ortable|ackageable) NaCl-based crypto library (Android x86-64)
+  maintainers:
+    - fallback-mnt-vaur@repology
+  licenses:
+    - custom:ISC
+- repo: vaur
+  srcname: android-x86-libsodium
+  binname: android-x86-libsodium
+  visiblename: android-x86-libsodium
+  version: 1.0.20
+  origversion: 1.0.20-2
+  status: outdated
+  summary: P(ortable|ackageable) NaCl-based crypto library (Android x86)
+  maintainers:
+    - fallback-mnt-vaur@repology
+  licenses:
+    - custom:ISC
+- repo: vaur
+  srcname: mingw-w64-libsodium
+  binname: mingw-w64-libsodium
+  visiblename: mingw-w64-libsodium
+  version: 1.0.20
+  origversion: 1.0.20-2
+  status: outdated
+  summary: A modern, portable, easy to use crypto library (mingw-w64)
+  maintainers:
+    - radioflash@aur
+    - martchus@aur
+  licenses:
+    - custom:ISC
+- repo: vaur
+  srcname: lib32-libsodium
+  binname: lib32-libsodium
+  visiblename: lib32-libsodium
+  version: 1.0.22
+  origversion: 1.0.22-1
+  status: outdated
+  summary: A modern, portable, easy to use crypto library
+  maintainers:
+    - fallback-mnt-vaur@repology
+  licenses:
+    - custom:ISC
+- repo: vaur
+  srcname: libsodium-static
+  binname: libsodium-static
+  visiblename: libsodium-static
+  version: 1.0.22
+  origversion: 1.0.22-1
+  status: outdated
+  summary: P(ortable|ackageable) NaCl-based crypto library (static library)
+  maintainers:
+    - pizzaman@aur
+  licenses:
+    - custom:ISC
+- repo: vaur
+  srcname: libsodium-git
+  binname: libsodium-git
+  visiblename: libsodium-git
+  version: 1.0.18.r575.g66a68f09
+  origversion: 1.0.18.r575.g66a68f09-1
+  status: rolling
+  summary: A modern, portable, easy to use crypto library
+  maintainers:
+    - chocobo1@aur
+  licenses:
+    - custom:ISC
+- repo: vaur
+  srcname: sodium-git
+  binname: sodium-git
+  visiblename: sodium-git
+  version: 0.1.0.319.3bb1da3
+  origversion: 0.1.0.319.3bb1da3-1
+  status: rolling
+  summary: Sodium is an editor inspired by Vim (but not a clone). It aims to be efficient, fast, and productive.
+  maintainers:
+    - fallback-mnt-vaur@repology
+  licenses:
+    - MIT
 - repo: vcpkg
   srcname: libsodium
   visiblename: libsodium
-  version: 1.0.22
+  version: 1.0.23
   origversion: null
-  status: outdated
+  status: newest
   summary: A modern and easy-to-use crypto library
 - repo: void_x86_64
   subrepo: x86_64
@@ -2980,24 +3141,15 @@
   licenses:
     - ISC
 - repo: vylen
-  subrepo: community
+  subrepo: extra
   srcname: libsodium
   visiblename: libsodium
   version: 1.0.23
-  origversion: 1.0.23-1
+  origversion: 1.0.23-2
   status: newest
   summary: A modern, portable, easy to use crypto library
   maintainers:
     - wonkru-dev@proton.me
-- repo: wikidata
-  srcname: Q80982991
-  visiblename: libsodium
-  version: 1.0.22
-  origversion: null
-  status: outdated
-  summary: crypto software library
-  licenses:
-    - ISC license
 - repo: xrepo
   srcname: libsodium
   visiblename: libsodium
