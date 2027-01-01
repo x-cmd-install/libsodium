@@ -58,12 +58,12 @@ x install libsodium
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 1 | 0 | 0 | 3 | 0 | 79 |
-| last60d | 2026-11-01 | 1 | 2 | 0 | 5 | 0 | 123 |
-| 90d | 2026-10-02 | 1 | 3 | 0 | 7 | 0 | 156 |
-| last180d | 2026-07-04 | 1 | 3 | 0 | 11 | 0 | 177 |
-| 360d | 2026-01-05 | 3 | 6 | 0 | 19 | 0 | 295 |
-| last720d | 2025-01-10 | 3 | 8 | 0 | 35 | 0 | 465 |
+| 30d | 2026-12-02 | 1 | 0 | 0 | 3 | 0 | 79 |
+| last60d | 2026-11-02 | 1 | 2 | 0 | 5 | 0 | 123 |
+| 90d | 2026-10-03 | 1 | 3 | 0 | 7 | 0 | 156 |
+| last180d | 2026-07-05 | 1 | 3 | 0 | 11 | 0 | 177 |
+| 360d | 2026-01-06 | 3 | 6 | 0 | 19 | 0 | 295 |
+| last720d | 2025-01-11 | 3 | 8 | 0 | 35 | 0 | 465 |
 
 ## Release 资产
 
@@ -82,6 +82,25 @@ x install libsodium
 | [libsodium-1.0.23.tar.gz.minisig2](https://github.com/jedisct1/libsodium/releases/download/1.0.23-RELEASE/libsodium-1.0.23.tar.gz.minisig2) | 10.4 KiB | `other` |
 | [libsodium-1.0.23.tar.gz.sig](https://github.com/jedisct1/libsodium/releases/download/1.0.23-RELEASE/libsodium-1.0.23.tar.gz.sig) | 594 B | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/libsodium) 上共有 **246** 个发行版报告此项目。**34** 个 ✅ 已是最新上游版本，**185** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `1.0.23` | ✅ latest |
+| Debian 14 | `1.0.23` | ✅ latest |
+| Debian 13 | `1.0.18` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.0.18` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `1.0.18` | ⚠️ outdated |
+| Arch | `1.0.22` | ⚠️ outdated |
+| Homebrew | `1.0.23` | ✅ latest |
+| Fedora rawhide | `1.0.22` | ⚠️ outdated |
+| Nix unstable | `1.0.22-unstable-2026-11-26` | ⚠️ outdated |
+| Void | `1.0.22` | ⚠️ outdated |
+| Alpine edge | `1.0.23` | ✅ latest |
+| openSUSE Tumbleweed | `1.0.22` | ⚠️ outdated |
+
 ## 改进这些数据
 
 libsodium 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `libsodium` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -91,4 +110,4 @@ libsodium 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261231.yml` · 2026-12-31T05:12:28Z._
+_数据快照: `data/card/270101.yml` · 2027-01-01T05:35:53Z._
