@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `1.0.23-RELEASE` (2026-12-21)
-- **Last commit**: 2026-12-30
+- **Last commit**: 2027-01-01
 - **Assets in release**: 12
 
 ## Popularity
 
-- **Stars**: 14,144 · **Forks**: 1,894 · **Open issues**: 862 · **Contributors**: 133
+- **Stars**: 14,146 · **Forks**: 1,894 · **Open issues**: 862 · **Contributors**: 133
 
 ## Totals (cumulative)
 
-- **Releases**: 36 · **Merged PRs**: 244 · **Open PRs**: 0 · **Closed issues**: 862 · **Open issues**: 0 · **Commits**: 4865
+- **Releases**: 36 · **Merged PRs**: 244 · **Open PRs**: 0 · **Closed issues**: 862 · **Open issues**: 0 · **Commits**: 4866
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 1 | 0 | 0 | 3 | 0 | 79 |
-| last60d | 2026-11-02 | 1 | 2 | 0 | 5 | 0 | 123 |
-| 90d | 2026-10-03 | 1 | 3 | 0 | 7 | 0 | 156 |
-| last180d | 2026-07-05 | 1 | 3 | 0 | 11 | 0 | 177 |
-| 360d | 2026-01-06 | 3 | 6 | 0 | 19 | 0 | 295 |
-| last720d | 2025-01-11 | 3 | 8 | 0 | 35 | 0 | 465 |
+| 30d | 2026-12-03 | 1 | 0 | 0 | 3 | 0 | 80 |
+| last60d | 2026-11-03 | 1 | 2 | 0 | 5 | 0 | 124 |
+| 90d | 2026-10-04 | 1 | 3 | 0 | 7 | 0 | 157 |
+| last180d | 2026-07-06 | 1 | 3 | 0 | 11 | 0 | 178 |
+| 360d | 2026-01-07 | 2 | 6 | 0 | 18 | 0 | 296 |
+| last720d | 2025-01-12 | 3 | 8 | 0 | 35 | 0 | 466 |
 
 ## Release assets
 
@@ -82,25 +82,6 @@ Lowest-scoring checks:
 | [libsodium-1.0.23.tar.gz.minisig2](https://github.com/jedisct1/libsodium/releases/download/1.0.23-RELEASE/libsodium-1.0.23.tar.gz.minisig2) | 10.4 KiB | `other` |
 | [libsodium-1.0.23.tar.gz.sig](https://github.com/jedisct1/libsodium/releases/download/1.0.23-RELEASE/libsodium-1.0.23.tar.gz.sig) | 594 B | `other` |
 
-## Distribution status
-
-Reported by **246** distros on [repology.org](https://repology.org/project/libsodium). **34** are ✅ on the latest upstream release, **185** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `1.0.23` | ✅ latest |
-| Debian 14 | `1.0.23` | ✅ latest |
-| Debian 13 | `1.0.18` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.0.18` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `1.0.18` | ⚠️ outdated |
-| Arch | `1.0.22` | ⚠️ outdated |
-| Homebrew | `1.0.23` | ✅ latest |
-| Fedora rawhide | `1.0.22` | ⚠️ outdated |
-| Nix unstable | `1.0.22-unstable-2026-11-26` | ⚠️ outdated |
-| Void | `1.0.22` | ⚠️ outdated |
-| Alpine edge | `1.0.23` | ✅ latest |
-| openSUSE Tumbleweed | `1.0.22` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for libsodium lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `libsodium` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -110,4 +91,4 @@ Install metadata for libsodium lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T05:35:52Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T04:59:50Z._
